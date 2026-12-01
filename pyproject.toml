@@ -1,0 +1,7 @@
+[project]
+name = "inf-defence"
+version = "0.1.0"
+description = "Учебная модель защищённого обмена между Алисой и Бобом"
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = ["cryptography>=40"]
