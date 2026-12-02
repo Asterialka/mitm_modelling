@@ -23,6 +23,7 @@ class Record:
 
 
 class UnexpectedSequence(ValueError):
+    pass
 
 
 @dataclass
